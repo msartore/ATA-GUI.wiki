@@ -1,5 +1,3 @@
-# Home · ATA-GUI Wiki
-
 ## Welcome to the ATA-GUI Wiki!
 
 ATA-GUI is a user-friendly graphical interface for managing Android platform tools. This wiki serves as a comprehensive guide to help you get started with ATA-GUI, configure it, and troubleshoot any issues you might encounter. Below, you'll find links to various sections that cover different aspects of ATA-GUI.
